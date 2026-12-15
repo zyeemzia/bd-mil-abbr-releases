@@ -1,5 +1,6 @@
 {
-  "latest_version": "1.2.0",
-  "apk_url": "https://github.com/zyeemzia/bd-mil-abbr-releases/releases/download/v1.2.0/bdma.apk",
-  "release_notes": "- Smart view, New appl links.\n- Added Tactical Suite.\n- Performance enhancements and bug fixes."
+  "latest_version": "1.2.1",
+  "apk_url": "https://github.com/zyeemzia/bd-mil-abbr-releases/releases/download/v1.2.1/bdma.apk",
+  "release_notes": "BD MIL ABBR 1.2.1\n\n• Latest features and fixes from the main edition\n• New splash screen for dark theme\n• In-app updates: a notification when a new version is out, then download and install inside the app; the download is checked before it installs\n• App icon follows the light / dark theme\n• Portrait and landscape layouts checked on every screen\n• Tactical Suite: new BD MIL WX icon\n• Faster, smoother, bug fixes\n\nIMPORTANT (one time only): this version is signed with a new key. If the update will not install, uninstall the old version first, then install this one. Updates after this install normally.",
+  "sha256": "c22294d8642bc3140d52ec71a78fc8882305371a9fd294a62ab9c56a33fc9360"
 }
